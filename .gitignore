@@ -1,0 +1,54 @@
+# --- Dependencies ---
+node_modules/
+.pnp
+.pnp.js
+
+# --- Testing ---
+coverage/
+
+# --- Production Build & Dist ---
+dist/
+dist_electron/
+release/
+build/
+
+# --- Environment Variables ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Stores & OS Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editor Directories ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- SQLite Database (CRITICAL) ---
+# Chặn file DB chính
+*.sqlite
+*.db
+
+# Chặn các file tạm của SQLite (WAL mode tạo ra 2 file này)
+*-wal
+*-shm
+
+# Cụ thể tên file trong dự án (đề phòng)
+database.sqlite
+Backup_*.sqlite
+
+# --- Electron ---
+# Nếu bạn có cấu hình lưu userData vào thư mục dự án khi dev
+userData/
